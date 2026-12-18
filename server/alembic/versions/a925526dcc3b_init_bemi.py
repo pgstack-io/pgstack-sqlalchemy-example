@@ -1,4 +1,4 @@
-"""Init Bemi
+"""Init PgStack
 
 Revision ID: a925526dcc3b
 Revises: 6d5d277f6ffc
@@ -10,7 +10,7 @@ from typing import Sequence, Union
 from alembic import op
 import sqlalchemy as sa
 
-from bemi import Bemi
+from pgstack_sqlalchemy import PgStack
 
 # revision identifiers, used by Alembic.
 revision: str = 'a925526dcc3b'
@@ -19,7 +19,7 @@ branch_labels: Union[str, Sequence[str], None] = None
 depends_on: Union[str, Sequence[str], None] = None
 
 def upgrade() -> None:
-    Bemi.migration_upgrade()
+    PgStack.migration_upgrade()
 
 def downgrade() -> None:
-    Bemi.migration_downgrade()
+    PgStack.migration_downgrade()

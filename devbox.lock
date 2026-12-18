@@ -18,6 +18,74 @@
         }
       }
     },
+    "github:NixOS/nixpkgs/nixpkgs-unstable": {
+      "last_modified": "2026-12-17T07:46:21Z",
+      "resolved": "github:NixOS/nixpkgs/1e69be93f90631933f1b6cb823bc985c152d2575?lastModified=1797493581&narHash=sha256-HMxPvn%2BE8xe2pPmMSAfY5wTMsLiTMo8adcwFCTZ0T9A%3D"
+    },
+    "pipenv@latest": {
+      "last_modified": "2026-12-17T07:46:21Z",
+      "resolved": "github:NixOS/nixpkgs/1e69be93f90631933f1b6cb823bc985c152d2575#pipenv",
+      "source": "devbox-search",
+      "version": "2026.5.1",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/xz8ly2aja3xja4xllwgih9l8k426hv38-pipenv-2026.5.1",
+              "default": true
+            },
+            {
+              "name": "dist",
+              "path": "/nix/store/ja42j91vqhnvjg7v3k9z1j3cddsghp58-pipenv-2026.5.1-dist"
+            }
+          ],
+          "store_path": "/nix/store/xz8ly2aja3xja4xllwgih9l8k426hv38-pipenv-2026.5.1"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/023gmcg1jf028kddb8f9cijqbf9qg3nf-pipenv-2026.5.1",
+              "default": true
+            },
+            {
+              "name": "dist",
+              "path": "/nix/store/b5qhm2rrmsn2ikq5zh992aqvpzmyw3n9-pipenv-2026.5.1-dist"
+            }
+          ],
+          "store_path": "/nix/store/023gmcg1jf028kddb8f9cijqbf9qg3nf-pipenv-2026.5.1"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/bbq5gib5glbs3gk1lilynqvqn6l78v6r-pipenv-2026.5.1",
+              "default": true
+            },
+            {
+              "name": "dist",
+              "path": "/nix/store/bac81l8q9ac19868gmf176kk0cnp5700-pipenv-2026.5.1-dist"
+            }
+          ],
+          "store_path": "/nix/store/bbq5gib5glbs3gk1lilynqvqn6l78v6r-pipenv-2026.5.1"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/qi7ra1n10pzqvr71il325dk3c61wyqq9-pipenv-2026.5.1",
+              "default": true
+            },
+            {
+              "name": "dist",
+              "path": "/nix/store/7xrr8vf6ia5bvw52idmzlayi3wqcshjn-pipenv-2026.5.1-dist"
+            }
+          ],
+          "store_path": "/nix/store/qi7ra1n10pzqvr71il325dk3c61wyqq9-pipenv-2026.5.1"
+        }
+      }
+    },
     "postgresql@latest": {
       "last_modified": "2023-11-24T00:36:48Z",
       "plugin_version": "0.0.2",
@@ -41,7 +109,7 @@
     },
     "python@latest": {
       "last_modified": "2024-05-12T16:19:40Z",
-      "plugin_version": "0.0.3",
+      "plugin_version": "0.0.5",
       "resolved": "github:NixOS/nixpkgs/3281bec7174f679eabf584591e75979a258d8c40#python312",
       "source": "devbox-search",
       "version": "3.12.3",

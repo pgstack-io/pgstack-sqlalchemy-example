@@ -1,4 +1,4 @@
-from bemi import Bemi, BemiFastAPIMiddleware
+from pgstack_sqlalchemy import PgStack, PgStackFastAPIMiddleware
 from typing import Union, List
 from sqlalchemy.orm import Session
 from pydantic import BaseModel
@@ -15,7 +15,7 @@ models.Base.metadata.create_all(bind=engine)
 app = FastAPI()
 
 app.add_middleware(
-    BemiFastAPIMiddleware,
+    PgStackFastAPIMiddleware,
     set_context=lambda request : {
         "endpoint": request.url.path,
         "method": request.method,

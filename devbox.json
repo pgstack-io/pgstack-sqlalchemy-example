@@ -2,7 +2,8 @@
   "packages": {
     "postgresql": "latest",
     "bun":        "latest",
-    "python":     "latest"
+    "python":     "latest",
+    "pipenv":     "latest"
   },
   "shell": {
     "init_hook": ". $VENV_DIR/bin/activate",

@@ -2,9 +2,9 @@ from sqlalchemy import create_engine
 from sqlalchemy.ext.declarative import declarative_base
 from sqlalchemy.orm import sessionmaker
 
-from bemi import Bemi
+from pgstack_sqlalchemy import PgStack
 
-SQLALCHEMY_DATABASE_URL = 'postgresql://postgres:postgres@127.0.0.1:5434/bemi_dev_source'
+SQLALCHEMY_DATABASE_URL = 'postgresql://postgres:postgres@127.0.0.1:5434/pgstack_dev_source'
 
 engine = create_engine(SQLALCHEMY_DATABASE_URL)
 

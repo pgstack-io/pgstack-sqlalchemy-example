@@ -8,7 +8,7 @@ fastapi = "*"
 sqlalchemy = "*"
 psycopg2-binary = "*"
 alembic = "*"
-bemi-sqlalchemy = "*"
+pgstack-sqlalchemy = "==0.1.1"
 
 [dev-packages]
 

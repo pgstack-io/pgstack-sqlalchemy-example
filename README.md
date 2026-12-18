@@ -1,6 +1,6 @@
-# Bemi SQLAlchemy Example
+# PgStack SQLAlchemy Example
 
-You can find a demo and detailed documentation here https://docs.bemi.io.
+You can find a demo and detailed documentation here https://pgstack.io/docs.
 
 ## System Dependencies
 
